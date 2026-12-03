@@ -1207,6 +1207,9 @@ export default function App() {
             <div className="mt-0.5">Créateur : Hylst - Geoffroy avec l&apos;aide d&apos;une IA</div>
           </div>
           <button
+            type="button"
+            aria-label={muted ? "Activer le son" : "Couper le son"}
+            aria-pressed={!muted}
             onClick={handleMute}
             className="pointer-events-auto rounded border border-cyan-700 bg-black/60 px-2 py-0.5 font-['VT323'] text-xs text-cyan-300 hover:bg-cyan-900/40"
           >
