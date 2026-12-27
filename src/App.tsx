@@ -1204,7 +1204,7 @@ export default function App() {
         <div className="flex items-end justify-between gap-2">
           <div className="font-['VT323'] text-[10px] text-cyan-300 opacity-50 sm:text-xs">
             <div>FLÈCHES/WASD · ESPACE · ÉCHAP:pause · M:son · B:bombe</div>
-            <div className="mt-0.5">Créateur : Hylst - Geoffroy avec l&apos;aide d&apos;une IA</div>
+            <div className="mt-0.5">Créateur : Hylst - Geoffroy avec l&apos;aide d&apos;une IA · Graphismes générés par IA</div>
           </div>
           <button
             type="button"
@@ -1301,7 +1301,7 @@ export default function App() {
             )}
 
             <p className="mt-6 font-['VT323'] text-[10px] text-gray-500">
-              Créateur : Hylst - Geoffroy avec l&apos;aide d&apos;une IA
+              Créateur : Hylst - Geoffroy avec l&apos;aide d&apos;une IA · Graphismes générés par IA
             </p>
           </div>
         </div>
